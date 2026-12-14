@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update npm to v8 [SECURITY]
+      hash: df6a039f3453d2c20b2c947bede71f94f5980090
+      body: |
+        Update npm from 7.11.1 to 8.11.0
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+  version: 0.5.103
+  title: ""
+  date: 2026-12-14T10:19:59.787Z
+- commits:
     - subject: "docs/jetson-agx-orin-devkit: Add mention about 64GB Devkit"
       hash: 26f9c868530130d25cdea44a518689775e3290e2
       body: ""
